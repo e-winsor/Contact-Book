@@ -1,0 +1,4 @@
+.git
+contact_book/contacts.db
+contact_book/__pycache__
+contact_book.log
